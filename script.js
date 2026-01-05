@@ -192,38 +192,3 @@ init()
 
 
 
-/*
-
-x = 1, size = 4
-
-(x+1) % size
-
-x = 0 => 1%4 = 1
-x = 1 => 2%4 = 2
-x = 2 => 3%4 = 3
-x = 3 => 4%4 = 0
-
-
-m % n => [0, n-1]
-
-
-size = 100 => index : 0 to 99
-
-currentIndex = 99
-currentIndex + 1 = 100 % size = 0
-
-
-Local Storage - Browser provides some storage.
-Very small = ~5-10 MB
-
-Key - Value => String - String
-
-If we want to store an array/object in the localStorgage, 
-we need to convert it into String. 
-
-Serialization = Converting object into string format.
-DeSerialization = Converting string into an object type.
-
-10 MB = 10 * 10^6 Bytes
-
-*/
